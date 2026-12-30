@@ -1,0 +1,574 @@
+[
+    {
+        "image": "extra_1.jpg",
+        "objects": [
+            {
+                "label": "bowl",
+                "confidence": 0.445,
+                "bbox": [
+                    1059.44,
+                    1545.84,
+                    1512.77,
+                    1861.98
+                ],
+                "color": "mixed",
+                "size": "small",
+                "position": "middle-center"
+            },
+            {
+                "label": "dining table",
+                "confidence": 0.333,
+                "bbox": [
+                    23.88,
+                    1510.15,
+                    2155.59,
+                    2874.12
+                ],
+                "color": "red",
+                "size": "large",
+                "position": "bottom-center"
+            },
+            {
+                "label": "teddy bear",
+                "confidence": 0.166,
+                "bbox": [
+                    980.91,
+                    748.93,
+                    2176.0,
+                    1548.8
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "middle-right"
+            }
+        ]
+    },
+    {
+        "image": "extra_3.jpg",
+        "objects": [
+            {
+                "label": "cup",
+                "confidence": 0.842,
+                "bbox": [
+                    523.21,
+                    1425.88,
+                    1203.12,
+                    1847.72
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "bottom-center"
+            },
+            {
+                "label": "dining table",
+                "confidence": 0.541,
+                "bbox": [
+                    1.11,
+                    741.78,
+                    1637.58,
+                    2048.0
+                ],
+                "color": "red",
+                "size": "large",
+                "position": "bottom-center"
+            },
+            {
+                "label": "hot dog",
+                "confidence": 0.405,
+                "bbox": [
+                    756.66,
+                    1051.05,
+                    1029.55,
+                    1331.19
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "middle-center"
+            }
+        ]
+    },
+    {
+        "image": "extra_4.jpg",
+        "objects": [
+            {
+                "label": "person",
+                "confidence": 0.691,
+                "bbox": [
+                    1719.47,
+                    2247.25,
+                    1781.18,
+                    2412.41
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "bottom-right"
+            },
+            {
+                "label": "person",
+                "confidence": 0.583,
+                "bbox": [
+                    1783.85,
+                    2253.73,
+                    1846.81,
+                    2416.04
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "bottom-right"
+            },
+            {
+                "label": "person",
+                "confidence": 0.482,
+                "bbox": [
+                    149.82,
+                    2246.04,
+                    220.64,
+                    2417.29
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "bottom-left"
+            }
+        ]
+    },
+    {
+        "image": "extra_5.jpg",
+        "objects": [
+            {
+                "label": "dog",
+                "confidence": 0.601,
+                "bbox": [
+                    1358.68,
+                    3.02,
+                    2557.66,
+                    1958.32
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "top-right"
+            },
+            {
+                "label": "teddy bear",
+                "confidence": 0.55,
+                "bbox": [
+                    861.21,
+                    2006.21,
+                    2474.33,
+                    3197.94
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "bottom-center"
+            },
+            {
+                "label": "donut",
+                "confidence": 0.4,
+                "bbox": [
+                    534.92,
+                    1008.68,
+                    1304.99,
+                    1489.87
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "middle-center"
+            }
+        ]
+    },
+    {
+        "image": "extra_6.jpg",
+        "objects": [
+            {
+                "label": "person",
+                "confidence": 0.772,
+                "bbox": [
+                    374.38,
+                    47.58,
+                    1625.62,
+                    1730.02
+                ],
+                "color": "red",
+                "size": "large",
+                "position": "middle-center"
+            },
+            {
+                "label": "laptop",
+                "confidence": 0.75,
+                "bbox": [
+                    397.57,
+                    1041.67,
+                    1313.17,
+                    1973.74
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "bottom-center"
+            },
+            {
+                "label": "cup",
+                "confidence": 0.638,
+                "bbox": [
+                    7.43,
+                    1829.22,
+                    276.31,
+                    2045.63
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "bottom-left"
+            }
+        ]
+    },
+    {
+        "image": "extra_9.jpg",
+        "objects": [
+            {
+                "label": "cup",
+                "confidence": 0.849,
+                "bbox": [
+                    62.4,
+                    588.52,
+                    229.46,
+                    805.74
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "middle-left"
+            },
+            {
+                "label": "person",
+                "confidence": 0.767,
+                "bbox": [
+                    831.71,
+                    175.68,
+                    1364.67,
+                    1703.92
+                ],
+                "color": "red",
+                "size": "large",
+                "position": "middle-right"
+            },
+            {
+                "label": "person",
+                "confidence": 0.588,
+                "bbox": [
+                    231.4,
+                    1200.43,
+                    865.53,
+                    1706.66
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "bottom-center"
+            }
+        ]
+    },
+    {
+        "image": "extra_14.jpg",
+        "objects": [
+            {
+                "label": "bowl",
+                "confidence": 0.76,
+                "bbox": [
+                    17.3,
+                    570.4,
+                    661.66,
+                    1142.19
+                ],
+                "color": "mixed",
+                "size": "large",
+                "position": "bottom-center"
+            },
+            {
+                "label": "person",
+                "confidence": 0.448,
+                "bbox": [
+                    114.18,
+                    144.19,
+                    719.53,
+                    612.91
+                ],
+                "color": "red",
+                "size": "large",
+                "position": "top-center"
+            },
+            {
+                "label": "dining table",
+                "confidence": 0.173,
+                "bbox": [
+                    2.54,
+                    371.19,
+                    714.11,
+                    1265.9
+                ],
+                "color": "mixed",
+                "size": "large",
+                "position": "middle-center"
+            }
+        ]
+    },
+    {
+        "image": "extra_16.jpg",
+        "objects": [
+            {
+                "label": "person",
+                "confidence": 0.881,
+                "bbox": [
+                    497.78,
+                    464.13,
+                    973.03,
+                    1348.57
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "bottom-right"
+            },
+            {
+                "label": "car",
+                "confidence": 0.812,
+                "bbox": [
+                    0.15,
+                    964.71,
+                    172.33,
+                    1261.71
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "bottom-left"
+            },
+            {
+                "label": "person",
+                "confidence": 0.746,
+                "bbox": [
+                    125.71,
+                    538.21,
+                    542.84,
+                    1349.79
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "bottom-left"
+            }
+        ]
+    },
+    {
+        "image": "extra_20.jpg",
+        "objects": [
+            {
+                "label": "vase",
+                "confidence": 0.755,
+                "bbox": [
+                    996.49,
+                    1200.85,
+                    1633.14,
+                    2031.83
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "bottom-right"
+            },
+            {
+                "label": "person",
+                "confidence": 0.67,
+                "bbox": [
+                    247.9,
+                    0.0,
+                    1635.8,
+                    2034.19
+                ],
+                "color": "red",
+                "size": "large",
+                "position": "middle-center"
+            },
+            {
+                "label": "sports ball",
+                "confidence": 0.407,
+                "bbox": [
+                    288.15,
+                    747.63,
+                    368.39,
+                    836.91
+                ],
+                "color": "yellow",
+                "size": "small",
+                "position": "middle-left"
+            }
+        ]
+    },
+    {
+        "image": "extra_21.jpg",
+        "objects": [
+            {
+                "label": "cake",
+                "confidence": 0.383,
+                "bbox": [
+                    637.48,
+                    957.57,
+                    868.69,
+                    1171.35
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "middle-center"
+            },
+            {
+                "label": "cake",
+                "confidence": 0.357,
+                "bbox": [
+                    270.72,
+                    805.33,
+                    490.59,
+                    992.06
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "middle-left"
+            },
+            {
+                "label": "knife",
+                "confidence": 0.357,
+                "bbox": [
+                    192.32,
+                    1756.79,
+                    587.28,
+                    2047.06
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "bottom-left"
+            }
+        ]
+    },
+    {
+        "image": "extra_22.jpg",
+        "objects": [
+            {
+                "label": "donut",
+                "confidence": 0.588,
+                "bbox": [
+                    375.77,
+                    1295.15,
+                    458.79,
+                    1346.55
+                ],
+                "color": "mixed",
+                "size": "small",
+                "position": "bottom-center"
+            },
+            {
+                "label": "donut",
+                "confidence": 0.464,
+                "bbox": [
+                    432.87,
+                    1261.54,
+                    514.76,
+                    1347.42
+                ],
+                "color": "mixed",
+                "size": "small",
+                "position": "bottom-center"
+            },
+            {
+                "label": "donut",
+                "confidence": 0.443,
+                "bbox": [
+                    454.63,
+                    1062.16,
+                    545.94,
+                    1127.96
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "bottom-center"
+            }
+        ]
+    },
+    {
+        "image": "extra_23.jpg",
+        "objects": [
+            {
+                "label": "couch",
+                "confidence": 0.748,
+                "bbox": [
+                    0.02,
+                    2.57,
+                    1366.0,
+                    1623.72
+                ],
+                "color": "red",
+                "size": "large",
+                "position": "middle-center"
+            },
+            {
+                "label": "person",
+                "confidence": 0.469,
+                "bbox": [
+                    205.38,
+                    0.0,
+                    1364.28,
+                    1663.9
+                ],
+                "color": "red",
+                "size": "large",
+                "position": "middle-center"
+            },
+            {
+                "label": "book",
+                "confidence": 0.261,
+                "bbox": [
+                    205.46,
+                    1005.34,
+                    519.93,
+                    1241.14
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "middle-left"
+            }
+        ]
+    },
+    {
+        "image": "extra_25.jpg",
+        "objects": [
+            {
+                "label": "sandwich",
+                "confidence": 0.911,
+                "bbox": [
+                    539.2,
+                    1425.15,
+                    1689.25,
+                    2356.81
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "middle-center"
+            },
+            {
+                "label": "cup",
+                "confidence": 0.483,
+                "bbox": [
+                    127.45,
+                    1647.9,
+                    601.39,
+                    2234.37
+                ],
+                "color": "yellow",
+                "size": "small",
+                "position": "bottom-left"
+            },
+            {
+                "label": "bottle",
+                "confidence": 0.412,
+                "bbox": [
+                    1622.45,
+                    1384.55,
+                    2060.81,
+                    2208.93
+                ],
+                "color": "blue",
+                "size": "small",
+                "position": "middle-right"
+            }
+        ]
+    }
+]
